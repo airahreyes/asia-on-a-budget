@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asia on a Budget | First-Timer's Travel Guide</title>
+  <meta name="description" content="Real daily budgets, transport tips, and honest mistakes from traveling across East and Southeast Asia.">
+
+  <!-- Bootstrap 5.3.3 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS (must come AFTER Bootstrap to override styles) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">Asia on a Budget</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/before-you-go.html">Before You Go</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Destinations
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="pages/china.html">China</a></li>
+                <li><a class="dropdown-item" href="pages/japan.html">Japan</a></li>
+                <li><a class="dropdown-item" href="pages/south-korea.html">South Korea</a></li>
+                <li><a class="dropdown-item" href="pages/philippines.html">Philippines</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#budget-calculator">Budget Tool</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section text-center text-white d-flex align-items-center">
+      <div class="container py-5">
+        <h1 class="display-4 fw-bold">Asia on a Budget</h1>
+        <p class="lead mb-4">Real daily costs, transport hacks, and honest mistakes for first-time travelers.</p>
+        <a href="pages/before-you-go.html" class="btn btn-danger btn-lg">Start Planning</a>
+      </div>
+    </section>
+
+    <!-- Destinations Overview -->
+    <section class="container my-5">
+      <h2 class="mb-4 text-center">Explore by Country</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">China</h3>
+              <p class="card-text">High-speed trains, Alipay setup, and navigating Beijing &amp; Shanghai without stress.</p>
+              <a href="pages/china.html" class="btn btn-outline-dark btn-sm">Read Guide</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Japan</h3>
+              <p class="card-text">IC cards, konbini meals, and making the most of a short stay.</p>
+              <a href="pages/japan.html" class="btn btn-outline-dark btn-sm">Read Guide</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">South Korea</h3>
+              <p class="card-text">T-money, street food markets, and 11 days of realistic daily expenses.</p>
+              <a href="pages/south-korea.html" class="btn btn-outline-dark btn-sm">Read Guide</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card h-100">
+            <div class="card-body">
+              <h3 class="h5 card-title">Philippines</h3>
+              <p class="card-text">Island transfers, Manila logistics, and beach budgeting between Manila and Boracay.</p>
+              <a href="pages/philippines.html" class="btn btn-outline-dark btn-sm">Read Guide</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Placeholder for JS Budget Calculator -->
+    <section id="budget-calculator" class="bg-light py-5">
+      <div class="container text-center">
+        <h2>Daily Budget Estimator</h2>
+        <p class="text-muted">Interactive JavaScript calculator coming in Week
