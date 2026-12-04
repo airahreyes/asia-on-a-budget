@@ -1,111 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Asia on a Budget | First-Timer's Travel Guide</title>
-  <meta name="description" content="Real daily budgets, transport tips, and honest mistakes from traveling across East and Southeast Asia.">
-
-  <!-- Bootstrap 5.3.3 CSS (CDN) -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
-  <!-- Custom CSS (must come AFTER Bootstrap to override styles) -->
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asia on a Budget | First Time Travelers</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Navigation Bar -->
-  <header>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
-      <div class="container">
-        <a class="navbar-brand fw-bold" href="index.html">Asia on a Budget</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="mainNavbar">
-          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="pages/before-you-go.html">Before You Go</a>
-            </li>
-            <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                Destinations
-              </a>
-              <ul class="dropdown-menu">
-                <li><a class="dropdown-item" href="pages/china.html">China</a></li>
-                <li><a class="dropdown-item" href="pages/japan.html">Japan</a></li>
-                <li><a class="dropdown-item" href="pages/south-korea.html">South Korea</a></li>
-                <li><a class="dropdown-item" href="pages/philippines.html">Philippines</a></li>
-              </ul>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#budget-calculator">Budget Tool</a>
-            </li>
-          </ul>
-        </div>
+<header>
+  <nav class="navbar">
+      <a href="index.html" class="brand">Asia on a Budget</a>
+      <div class="nav-links">
+      <a href="index.html">Home</a> 
+      <a href="pages/before-you-go.html">Before You Go</a>
+      <a href="#budget-calculator">Budget Tool</a>
       </div>
-    </nav>
-  </header>
+  </nav>
+</header>
 
-  <!-- Main Content -->
-  <main>
-    <!-- Hero Section -->
-    <section class="hero-section text-center text-white d-flex align-items-center">
-      <div class="container py-5">
-        <h1 class="display-4 fw-bold">Asia on a Budget</h1>
-        <p class="lead mb-4">Real daily costs, transport hacks, and honest mistakes for first-time travelers.</p>
-        <a href="pages/before-you-go.html" class="btn btn-danger btn-lg">Start Planning</a>
+<main>
+  <section class="hero-section">
+    <h1>Asia on a Budget</h1>
+    <p>Real daily costs, transport hacks, and honest mistakes for first-time travelers</p>
+    <a href="pages/before-you-go.html">Start Planning</a>
+  </section>
+
+  <section class="countries-section">
+    <h2>Explore by Country</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="img/china.jpeg" alt="Great Wall of China">
+        <h3>China</h3>
+        <p>High-speed trains, mobile payments, and getting around big cities</p>
+        <a href="pages/china.html">Read Guide</a>
       </div>
-    </section>
-
-    <!-- Destinations Overview -->
-    <section class="container my-5">
-      <h2 class="mb-4 text-center">Explore by Country</h2>
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-3">
-          <div class="card h-100">
-            <div class="card-body">
-              <h3 class="h5 card-title">China</h3>
-              <p class="card-text">High-speed trains, Alipay setup, and navigating Beijing &amp; Shanghai without stress.</p>
-              <a href="pages/china.html" class="btn btn-outline-dark btn-sm">Read Guide</a>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-3">
-          <div class="card h-100">
-            <div class="card-body">
-              <h3 class="h5 card-title">Japan</h3>
-              <p class="card-text">IC cards, konbini meals, and making the most of a short stay.</p>
-              <a href="pages/japan.html" class="btn btn-outline-dark btn-sm">Read Guide</a>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-3">
-          <div class="card h-100">
-            <div class="card-body">
-              <h3 class="h5 card-title">South Korea</h3>
-              <p class="card-text">T-money, street food markets, and 11 days of realistic daily expenses.</p>
-              <a href="pages/south-korea.html" class="btn btn-outline-dark btn-sm">Read Guide</a>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-3">
-          <div class="card h-100">
-            <div class="card-body">
-              <h3 class="h5 card-title">Philippines</h3>
-              <p class="card-text">Island transfers, Manila logistics, and beach budgeting between Manila and Boracay.</p>
-              <a href="pages/philippines.html" class="btn btn-outline-dark btn-sm">Read Guide</a>
-            </div>
-          </div>
-        </div>
+      <div class="card">
+        <img src="img/japan.jpeg" alt="Akihabara Electric Town">
+        <h3>Japan</h3>
+        <p>Transport cards, convenience store meals, and making the most of a short stay</p>
+        <a href="pages/japan.html">Read Guide</a>
       </div>
-    </section>
+      <div class="card">
+        <img src="img/korea.jpeg" alt="Gyeongbokgung Palace">
+        <h3>South Korea</h3>
+        <p>Transport cards, street food markets, and realistic daily expenses</p>
+        <a href="pages/south-korea.html">Read Guide</a>
+      </div>
+      <div class="card">
+        <img src="img/philippines.jpeg" alt="Island Hopping">
+        <h3>Philippines</h3>
+        <p>Island transfers, city logistics, and budgeting for beach days</p>
+        <a href="pages/philippines.html">Read Guide</a>
+      </div>
+    </div>
+  </section>
 
-    <!-- Placeholder for JS Budget Calculator -->
-    <section id="budget-calculator" class="bg-light py-5">
-      <div class="container text-center">
-        <h2>Daily Budget Estimator</h2>
-        <p class="text-muted">Interactive JavaScript calculator coming in Week
+  <section id="budget-calculator" class="budget-section">
+    <h2>Daily Budget Estimator</h2>
+    <p>Choose your destination, trip length, and travel style to estimate your daily and total cost</p>
+    
+    <div class="calculator-box">
+      <label for="country">Destination</label>
+     <select id="country">
+      <option value="China">China</option>
+      <option value="Japan">Japan</option>
+      <option value="South Korea">South Korea</option>
+      <option value="Philippines">Philippines</option>
+    </select>
+
+    <label for="days">Number of Days</label>
+    <input type="number" id="days" value="7" min="1" max="60">
+    
+    <label for="style">Travel Style</label>
+    <select id="style">
+      <option value="Budget">Budget (Hostels, street food &amp; public transport)</option>
+      <option value="Mid-Range">Mid-Range (Hotels, restaurants &amp; occasional taxis)</option>
+    </select>
+
+    <button type="button" onclick="calculateBudget()">Calculate</button>
+    <p id="budget-result"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Asia on a Budget &mdash; Airah Reyes</p>
+  <p>Honest travel guides &amp; Budget tips for first-timers</p>
+  <a href="https://github.com/airahreyes" target="_blank" aria-label="Github">
+    <img src="img/github.svg" alt="Github" width="24" height="24">
+  </a>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
