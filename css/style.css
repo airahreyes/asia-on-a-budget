@@ -1,20 +1,22 @@
+/* PALETTE*/
 :root {
   --blue: #1d2d44;
   --red: #c83e4d;
   --dark-red: #a32e3b;
   --light-bg: whitesmoke;
   --charcoal: #1f1e1e;
-  --ligh-border: lightgray;
+  --light-border: lightgray;
 }
 
 * {
   box-sizing: border-box;
 }
+
 body {
   font-family: system-ui, sans-serif;
   line-height: 1.6;
   margin: 0;
-  color: black ;
+  color: black;
 }
 
 /* Navbar */
@@ -22,7 +24,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color:var(--charcoal);
+  background-color: var(--charcoal);
   padding: 16px 32px;
 }
 
@@ -45,24 +47,47 @@ body {
   gap: 20px;
 }
 
+footer {
+  background-color: rgb(31, 30, 30);
+  color: white;
+  text-align: center;
+  padding: 24px;
+}
+
+footer a {
+  color: white;
+  display: inline-block;
+  margin-top: 8px;
+}
+
+footer a:hover {
+  color: var(--red);
+}
+
+footer img {
+  filter: invert(1);
+}
+
+/* HOME*/
+
 .hero-section {
-    background-color: var(--blue);
-    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),url("../img/hero-asia.jpeg");
-    background-size: cover;
-    background-position: center;
-    color: white;
-    text-align: center;
-    padding: 100px 20px;
+  background-color: var(--blue);
+  background-image: url("../img/hero-asia.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
 }
 
 .hero-section a {
   display: inline-block;
   margin-top: 16px;
   background-color: var(--red);
-    color: white;
-    text-decoration: none;
-    padding: 12px 24px;
-    border-radius: 6px;
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 6px;
 }
 
 .hero-section a:hover {
@@ -72,10 +97,9 @@ body {
 .countries-section {
   max-width: 1140px;
   margin: 0 auto;
-  padding: 0%;
 }
 
-.countries-section h2{
+.countries-section h2 {
   text-align: center;
   margin-top: 40px;
   margin-bottom: 0;
@@ -120,6 +144,8 @@ body {
   border-color: var(--blue);
 }
 
+/*BUDGET CALCULATOR*/
+
 .budget-section {
   background-color: var(--light-bg);
   padding: 60px 20px;
@@ -130,7 +156,7 @@ body {
   max-width: 500px;
   margin: 30px auto 0 auto;
   background-color: white;
-  padding: 30px; 
+  padding: 30px;
   border-radius: 8px;
   border: 1px solid lightgray;
   text-align: left;
@@ -163,6 +189,7 @@ body {
   font-weight: bold;
   cursor: pointer;
 }
+
 .calculator-box button:hover {
   background-color: var(--dark-red);
 }
@@ -174,43 +201,8 @@ body {
   text-align: center;
 }
 
-footer {
-  background-color: rgb(31, 30, 30);
-  color: white;
-  text-align: center;
-  padding: 24px;
-}
-
-footer a {
-  color: white;
-  display: inline-block;
-  margin-top: 8px;
-}
-
-footer a:hover {
-  color: var(--red);
-}
-
-footer img {
-  filter: invert(1);
-}
-
-@media (max-width: 768px) {
-  .navbar, .cards {
-    flex-direction: column;
-  }
-  .card {
-    flex: 0 0 100%;
-  }
-}
-
-.guide-page {
-  max-width: 900px;
-  margin: 0 auto;
-  padding: 40px 20px 60px 20px;
-}
-
-.page-header {
+/* BEFORE YOU GO*/
+.page-banner {
   background-color: var(--blue);
   background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/hero-asia.jpeg");
   background-size: cover;
@@ -218,6 +210,17 @@ footer img {
   color: white;
   text-align: left;
   padding: 80px 20px;
+}
+
+.page-banner h1 {
+  font-size: 2.4rem;
+  margin: 0 0 10px 0;
+}
+
+.page-banner p {
+  font-size: 1.05rem;
+  margin: 0 0 10px 0;
+  max-width: 600px;
 }
 
 .badge {
@@ -232,37 +235,27 @@ footer img {
   margin-bottom: 14px;
 }
 
-.page-header h1 {
-  font-size: 2.4rem;
-  margin: 0 0 10px 0;
-}
-
-.page-header p {
-  font-size: 1.05rem;
-  margin: 0 0 10px 0;
-  max-width: 600px;
-}
-
 .guide-page {
   max-width: 900px;
   margin: 0 auto;
-  padding: 50px 20px;
+  padding: 40px 20px 60px 20px;
 }
 
 .guide {
   display: flex;
-  align-items: center;
+  flex-direction: row;
+  align-items: stretch;
   gap: 25px;
   background-color: white;
-  border: 1px solid lightgray;
+  border: 1px solid var(--light-border);
   border-radius: 8px;
-  padding: 20px ;
+  padding: 20px;
   margin-bottom: 24px;
 }
 
 .guide img {
   width: 240px;
-  height: 180px;
+  height: auto;
   object-fit: cover;
   border-radius: 6px;
   flex-shrink: 0;
@@ -276,7 +269,7 @@ footer img {
 }
 
 .guide p,
-.guide li{
+.guide li {
   line-height: 1.8;
   color: var(--charcoal);
   margin: 0;
@@ -291,10 +284,111 @@ footer img {
   margin-bottom: 6px;
 }
 
-.guide-hero-img {
-  width: 100%;
-  max-height: 360px;
-  object-fit: cover;
-  border-radius: 10px;
-  margin-bottom: 30px;
+/*CHINA*/
+.banner-china {
+  background-color: var(--blue);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/china.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: left;
+  padding: 80px 20px;
+}
+
+.banner-china h1 {
+  font-size: 2.4rem;
+  margin: 0 0 10px 0;
+}
+
+.banner-china p {
+  font-size: 1.05rem;
+  margin: 0 0 10px 0;
+  max-width: 600px;
+}
+
+/*JAPAN*/
+.banner-japan {
+  background-color: var(--blue);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/japan.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: left;
+  padding: 80px 20px;
+}
+
+.banner-japan h1 {
+  font-size: 2.4rem;
+  margin: 0 0 10px 0;
+}
+
+.banner-japan p {
+  font-size: 1.05rem;
+  margin: 0 0 10px 0;
+  max-width: 600px;
+}
+
+/*SOUTH KOREA*/
+.banner-korea {
+  background-color: var(--blue);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/korea.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: left;
+  padding: 80px 20px;
+}
+
+.banner-korea h1 {
+  font-size: 2.4rem;
+  margin: 0 0 10px 0;
+}
+
+.banner-korea p {
+  font-size: 1.05rem;
+  margin: 0 0 10px 0;
+  max-width: 600px;
+}
+
+/*PHILIPPINES*/
+.banner-philippines {
+  background-color: var(--blue);
+  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/philippines.jpeg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: left;
+  padding: 80px 20px;
+}
+
+.banner-philippines h1 {
+  font-size: 2.4rem;
+  margin: 0 0 10px 0;
+}
+
+.banner-philippines p {
+  font-size: 1.05rem;
+  margin: 0 0 10px 0;
+  max-width: 600px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+  .navbar,
+  .cards {
+    flex-direction: column;
+  }
+
+  .card {
+    flex: 0 0 100%;
+  }
+
+  .guide {
+    flex-direction: column;
+  }
+
+  .guide img {
+    width: 100%;
+  }
 }

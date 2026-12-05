@@ -9,7 +9,7 @@ function calculateBudget() {
         return;
     }
 
-    let dailyCost = 0
+    let dailyCost = 0;
 
     if (country === 'China') {
         dailyCost= 35;
@@ -18,7 +18,7 @@ function calculateBudget() {
     } else if (country === 'South Korea') {
         dailyCost = 40;
     } else if (country === 'Philippines') {
-        dailyCost= 20;
+        dailyCost= 25;
     }
 
     if (style === 'Mid-Range') {
