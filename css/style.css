@@ -453,7 +453,7 @@ footer img {
   margin-bottom: 6px;
 }
 
-/*BANNER*/
+/*COUNTRIES*/
 .banner-china {
    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/china.jpeg");
 }
@@ -468,6 +468,30 @@ footer img {
   background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/philippines.jpeg");
 }
 
+.country-switcher{
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.country-switcher a {
+  padding: 8px 16px;
+  border-radius: 6px;
+  border: 1px solid var(--blue);
+  background-color: white;
+  color: var(--blue);
+  text-decoration: none;
+  font: 0.95rem;
+  font-weight: bold;
+}
+
+.country-switcher a:hover,
+.country-switcher a.active {
+  background-color: var(--blue);
+  color: white;
+}
 /*MY EXPERIENCE*/
 
 .experience-page {
