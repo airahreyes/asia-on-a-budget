@@ -1,0 +1,72 @@
+---
+title: "Asia on a Budget"
+subtitle: "A Travel Guide & Daily Cost Estimator"
+author: "Airahsabrine Alessandra Reyes"
+format:
+  revealjs:
+    theme: sky
+    slide-number: true
+    transition: slide
+---
+
+## Project Overview
+- A website created to help students and young travellers as myself, plan affordable trips across Asia.
+- **Destinations:** South Korea, Japan, Philippines and China.
+- **Website:** Practical itineraries, local tips, daily budget calculator and also my personal experience on each destination.
+
+## Concept & Purpose
+Making independent travel across Asia less intimidating and more affordable.
+
+- Sharing realistic daily expenses and transport hacks
+- Turning personal travel mistakes into actionable tips
+- Combining editorial guides with an interactive budget tool
+
+## Target & Values
+Principles guiding content and design choices.
+
+- **Clarity:** essential tips without overwhelming text
+- **Honesty over hype:** real student budgets and practical logistics
+- **Accessibility:** clean structure readable on both desktop and mobile
+
+## Site Structure
+The website is organized into clear pages.
+
+- `index.html` — Hero banner, destination cards, and budget calculator
+- `before-you-go.html` — Timeline, country comparison table, eSIM & checklist
+- `china.html`, `japan.html`, `south-korea.html`, `philippines.html` — Country guides
+- `my-experience.html` — About me and my personal travel log with photo carousels
+
+## Design & Responsiveness
+The layout adapts smoothly across devices without heavy frameworks.
+
+- Semantic HTML5 structure (`header`, `nav`, `main`, `section`, `footer`)
+- Custom CSS with Flexbox and CSS variables (`:root`)
+- Targeted `@media` queries for mobile stacking and spacing
+
+## Visual & Interactive Details
+Small UI choices guide navigation and keep the interface engaging.
+
+- **Hero & Banners:** full-width photography with dark gradient overlays for contrast
+- **Destination Cards:** hover zoom effect contained inside `.card-img-box`
+- **Call-to-Action Buttons:** smooth CSS `transition` and `scale` feedback
+
+## JavaScript & Bootstrap
+Lightweight interactivity where needed.
+
+- **Daily Budget Estimator (Vanilla JS):** calculates daily and total trip costs based on destination, days, and travel style
+- **Photo Carousels (Bootstrap 5.3.3):** integrated in *My Experience* to showcase personal trip galleries only using my photos
+
+## Challenges & Lessons Learned
+- Managing relative paths cleanly across root and `pages/` subfolders
+- Fixing mobile responsiveness (`background-attachment: scroll` and stacking cards)
+- Keeping CSS consistent using centralized color variables
+
+## Social Presence & Future Plans
+- **Instagram & TikTok:** short-form travel tips, daily cost breakdowns, and itinerary reels linking back to the site
+- **Future updates:** live currency converter, interactive packing checklist, and new destinations
+
+## AI Fair Use Statement
+Generative AI tools were used strictly as a learning and debugging assistant for CSS layout troubleshooting, responsive fixes, and code review. All travel guides, personal experiences, photographs, and design decisions are original.
+
+## Safe Travels
+[Explore Asia on a Budget](https://airahreyes.github.io/asia-on-a-budget)

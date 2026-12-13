@@ -14,9 +14,11 @@
 
 body {
   font-family: system-ui, sans-serif;
+  font-size: 18px;
   line-height: 1.6;
   margin: 0;
   color: black;
+  background-color: rgb(232, 242, 245);
 }
 
 /* Navbar */
@@ -84,6 +86,7 @@ footer img {
   background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("../img/hero-asia.jpeg");  
   background-size: cover;
   background-position: center;
+  background-attachment:fixed;
   color: white;
   text-align: center;
   padding: 40px 20px;
@@ -94,13 +97,13 @@ footer img {
 }
 
 .hero-section h1 {
-  font-size: 50px;
+  font-size: 4rem;
   font-weight: bold;
   margin-bottom: 5px;
 }
 
 .hero-section p {
-  font-size: 20px;
+  font-size: 1.25rem;
   margin-top: 0px;
 }
 
@@ -110,12 +113,14 @@ footer img {
   background-color: var(--red);
   color: white;
   text-decoration: none;
-  padding: 12px 24px;
+  padding: 12px 28px;
   border-radius: 6px;
+  transition: transform 0.25s ease, background-color 0.25s ease;
 }
 
 .hero-section a:hover {
   background-color: var(--dark-red);
+  transform: scale(1.06);
 }
 
 .countries-section {
@@ -126,6 +131,7 @@ footer img {
 .countries-section h2 {
   text-align: center;
   font-weight: bold;
+  color: var(--blue);
   margin-top: 40px;
   margin-bottom: 0;
 }
@@ -140,39 +146,98 @@ footer img {
 
 .card {
   flex: 0 0 48%;
-  border: 1px solid lightgray;
-  border-radius: 8px;
-  padding: 20px;
+  background-color: white;
+  border-top: 4px solid var(--red);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 14px rgba(15, 28, 46, 0.08);
 }
 
-.card img {
+.card h3 {
+  margin-top: 0;
+  color: var(--blue);
+}
+
+.country-card {
+  position: relative;
+  min-height: 380px;
+  overflow: hidden;
+  border-top: none;
+  background-color: var(--blue);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.card-img-box {
+  position: absolute;
   width: 100%;
-  max-width: 100%;
-  height: 220px;
-  object-fit: cover;
-  border-radius: 6px;
+  height: 100%;
+  overflow: hidden;
+  top: 0;
+  left: 0;
 }
 
-.card a {
-  display: inline-block;
-  margin-top: 12px;
-  padding: 8px 14px;
-  border: 1px solid black;
+.card-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.card-img-box::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0) 35%, rgba(0, 0, 0, 0.8));
+}
+
+.card:hover .card-img-box img {
+  transform: scale(1.1);
+}
+
+.country-card h3,
+.country-card p,
+.country-card a {
+  position: relative;
+  z-index: 1;
+}
+
+.country-card h3 {
+  font-size: 1.8rem;
+  color: white;
+  margin: 0 0 6px 0;
+}
+
+.country-card p {
+  margin: 0 0 14px 0;
+}
+
+.country-card a {
+  align-self: flex-start;
+  padding: 8px 16px;
+  border: 1px solid white;
   border-radius: 5px;
   color: black;
+  background-color: white;
   text-decoration: none;
 }
 
-.card a:hover {
-  background-color: var(--blue);
+.country-card a:hover {
+  background-color: var(--red);
+  border-color: var(--dark-red);
   color: white;
-  border-color: var(--blue);
 }
 
 /*BUDGET CALCULATOR*/
 
 .budget-section {
-  background-color: var(--light-bg);
+  background-color: var(--blue);
+  color: white;
   padding: 60px 20px;
   text-align: center;
 }
@@ -181,9 +246,9 @@ footer img {
   max-width: 500px;
   margin: 30px auto 0 auto;
   background-color: white;
+  color: var(--charcoal);
   padding: 30px;
-  border-radius: 8px;
-  border: 1px solid lightgray;
+  border-radius: 12px;
   text-align: left;
   display: flex;
   flex-direction: column;
@@ -210,6 +275,7 @@ footer img {
   background-color: var(--red);
   color: white;
   border: none;
+  border-radius: 6px;
   font-size: 1rem;
   font-weight: bold;
   cursor: pointer;
@@ -224,6 +290,7 @@ footer img {
   font-weight: bold;
   font-size: 1.1rem;
   text-align: center;
+  color: var(--blue);
 }
 
 /* BEFORE YOU GO*/
@@ -271,160 +338,134 @@ footer img {
 .guide-page {
   max-width: 900px;
   margin: 0 auto;
-  padding: 40px 20px 60px 20px;
+  padding: 0px 20px 60px 20px;
 }
 
-.guide {
+.guide,
+.guide2 {
   display: flex;
-  flex-direction: row;
   align-items: stretch;
   gap: 25px;
   background-color: white;
-  border: 1px solid var(--light-border);
-  border-radius: 8px;
+  border-radius: 12px;
   padding: 20px;
-  margin-bottom: 24px;
+  margin: 24px 0;
+  box-shadow: 0 4px 14px rgba(15, 28, 46, 0.08);
+}
+.guide {
+  flex-direction: row;
 }
 
-.guide img {
+.guide2 {
+  flex-direction: row-reverse;
+}
+
+.guide img,
+.guide2 img{
   width: 240px;
-  height:auto;
+  height: auto;
   object-fit: cover;
   border-radius: 6px;
   flex-shrink: 0;
 }
 
-.guide h2 {
+.guide h2,
+.guide2 h2 {
   font-size: 1.35rem;
   font-weight: bold;
   margin-top: 0;
   margin-bottom: 10px;
   color: var(--blue);
+
 }
 
 .guide p,
-.guide li {
+.guide2 p {
   line-height: 1.8;
-  color: var(--charcoal);
-  margin: 0;
-  margin-bottom: 10px;
+  margin: 0 0 10px 0;
 }
 
-.guide ul {
+.guide ul, 
+.guide2 ul{
   margin-top: 8px;
   padding-left: 20px;
 }
 
-.guide li {
+.guide li,
+.guide2 li {
+  line-height: 1.8;
   margin-bottom: 6px;
 }
 
-/*CHINA*/
+.glance {
+  width: 100%;
+  max-width: 900px;
+  margin: 20px auto 40px auto;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+.glance th,
+.glance td {
+  border: 1px solid var(--light-border);
+  padding: 12px;
+  text-align: left;
+}
+
+.glance th {
+  background-color: var(--blue);
+  color: white;
+}
+
+.plan-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0px 20px 60px 20px;
+  display: flex;
+  gap: 25px;
+  align-items: stretch;
+
+}
+
+.plan {
+  flex: 1;
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 24px 0;
+  box-shadow: 0 4px 14px rgba(15, 28, 46, 0.08);
+}
+
+.plan h2 {
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 10px;
+  color: var(--blue);
+}
+
+.plan ul {
+  margin: 8px 0 0 0;
+  padding-left: 20px;
+}
+
+.plan li {
+  line-height: 1.8;
+  margin-bottom: 6px;
+}
+
+/*BANNER*/
 .banner-china {
-  background-color: var(--blue);
-  background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/china.jpeg");
-  background-size: cover;
-  background-position: center;
-  color: white;
-  text-align: left;
-  padding: 80px 20px;
-  line-height: 2;
-  min-height: 310px;
+   background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/china.jpeg");
 }
 
-.banner-china h1 {
-  font-size: 2.4rem;
-  font-weight: bold;
-  line-height: 2;
-  margin: 0 0 10px 0;
-}
-
-.banner-china p {
-  font-size: 1.05rem;
-  line-height: 2;
-  margin: 0 0 10px 0;
-  max-width: 600px;
-}
-
-/*JAPAN*/
-.banner-japan {
-  background-color: var(--blue);
+.banner-japan{
   background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/japan.jpeg");
-  background-size: cover;
-  background-position: center;
-  color: white;
-  text-align: left;
-  padding: 80px 20px;
-  line-height: 2;
-  min-height: 310px;
 }
-
-.banner-japan h1 {
-  font-size: 2.4rem;
-  font-weight: bold;
-  line-height: 2;
-  margin: 0 0 10px 0;
-}
-
-.banner-japan p {
-  font-size: 1.05rem;
-  line-height: 2;
-  margin: 0 0 10px 0;
-  max-width: 600px;
-}
-
-/*SOUTH KOREA*/
 .banner-korea {
-  background-color: var(--blue);
   background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/korea.jpeg");
-  background-size: cover;
-  background-position: center;
-  color: white;
-  text-align: left;
-  padding: 80px 20px;
-  line-height: 2;
-  min-height: 310px;
 }
-
-.banner-korea h1 {
-  font-size: 2.4rem;
-  font-weight: bold;
-  line-height: 2;
-  margin: 0 0 10px 0;
-}
-
-.banner-korea p {
-  font-size: 1.05rem;
-  line-height: 2;
-  margin: 0 0 10px 0;
-  max-width: 600px;
-}
-
-/*PHILIPPINES*/
 .banner-philippines {
-  background-color: var(--blue);
   background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url("../img/philippines.jpeg");
-  background-size: cover;
-  background-position: center;
-  color: white;
-  text-align: left;
-  padding: 80px 20px;
-  line-height: 2;
-  min-height: 310px;
-}
-
-.banner-philippines h1 {
-  font-size: 2.4rem;
-  font-weight: bold;
-  line-height: 2;
-  margin: 0 0 10px 0;
-}
-
-.banner-philippines p {
-  font-size: 1.05rem;
-  line-height: 2;
-  margin: 0 0 10px 0;
-  max-width: 600px;
 }
 
 /*MY EXPERIENCE*/
@@ -435,32 +476,39 @@ footer img {
   padding: 40px 20px 60px 20px;
 }
 
-.guide .carousel {
+.guide .carousel, 
+.guide2 .carousel {
   width: 240px;
   height: auto;
   border-radius: 6px;
   flex-shrink: 0;
   overflow: hidden;
+  min-height: 300px;
 }
 .guide .carousel-inner,
 .guide .carousel-item,
-.guide .carousel img {
+.guide .carousel img, 
+.guide2 .carousel-inner,
+.guide2 .carousel-item,
+.guide2 .carousel img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.my-trips h3{
+.my-trips h2{
   text-align: center;
   font-weight: bold;
+  color: var(--blue);
+  margin: 50px 0 25px 0;
 }
-
 
 /* RESPONSIVE */
 @media (max-width: 768px) {
 
   .navbar,
-  .cards {
+  .cards,
+  .plan-page {
     flex-direction: column;
   }
 
@@ -468,14 +516,25 @@ footer img {
     flex: 0 0 100%;
   }
 
-  .guide {
+  .guide, 
+  .guide2{
     flex-direction: column;
   }
 
   .guide img,
-  .guide .carousel{
+  .guide .carousel,
+  .guide2 img,
+  .guide2 .carousel{
     width: 100%;
   }
+  .page-banner {
+    padding: 60px 20px;
+  }
 
-
+  .hero-section {
+    background-attachment: scroll;
+  }
+  .hero-section h1 {
+    font-size: 2.8rem;
+  }
 }

@@ -28,3 +28,4 @@ function calculateBudget() {
     let total = dailyCost * days;
     result.textContent = 'Estimated total: €' + total + ' (€' + dailyCost + '/day)';
 }
+
