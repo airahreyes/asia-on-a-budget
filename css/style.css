@@ -512,6 +512,17 @@ footer img {
     flex-direction: column;
   }
 
+.navbar {
+    padding: 14px 16px;
+    gap: 8px;
+  }
+
+  .nav-links {
+    justify-content: center;
+    gap: 14px;
+    font-size: 0.95rem;
+  }
+  
   .card {
     flex: 0 0 100%;
   }
