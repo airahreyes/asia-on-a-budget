@@ -3,8 +3,8 @@ Real daily costs, transport hacks, and honest mistakes for first-time travelers
 Exam project for Web Communication.
 
 - Live site: [link](https://airahreyes.github.io/asia-on-a-budget)
-- Presentation: [Reveal.js Slides](https://airahreyes.github.io/asia-on-a-budget/presentation/slides.html): 
-
+- Presentation: [Reveal.js Slides](https://airahreyes.github.io/asia-on-a-budget/presentation/presentation.html)
+ 
 ## The idea
 A website created to help students and young travelers like myself plan affordable trips across Asia. I chose to build this project because many of my friends always asked how I managed to travel, study, and work at the same time; I wanted to create a practical resource showing that organizing a trip to Asia is not as difficult or expensive as it seems.
 
