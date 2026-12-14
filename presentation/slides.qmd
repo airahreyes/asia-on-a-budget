@@ -57,9 +57,13 @@ Lightweight interactivity where needed.
 - **Photo Carousels (Bootstrap 5.3.3):** integrated in *My Experience* to showcase personal trip galleries only using my photos
 
 ## Challenges & Lessons Learned
-- Managing relative paths cleanly across root and `pages/` subfolders
-- Fixing mobile responsiveness (`background-attachment: scroll` and stacking cards)
-- Keeping CSS consistent using centralized color variables
+
+- **Budget calculator:** I started from the age checker seen in class and adapted it (inputs, `if/else`, `textContent`); the hardest part was making it work with three inputs and a daily cost per country.
+- **Finding my own style:** I looked at many websites and brainstormed on paper before choosing layout and colours.
+- **Bootstrap:** I explored it for ideas, but loading it on *My Experience* broke my text styles, so I rebuilt that page and now use it only for the carousels.
+- **Photos:** I was afraid they were too heavy, so I [resized / compressed] them before uploading.
+- **Keeping the site clear:** I cut long texts and repeated sections, using cards, a table and short bullet lists.
+- **Debugging:** a wrong unit (`240%` instead of `240px`) pushed a photo out of its box; I found it with the browser's Inspect tool.
 
 ## Social Presence & Future Plans
 - **Instagram & TikTok:** short-form travel tips, daily cost breakdowns, and itinerary reels linking back to the site
