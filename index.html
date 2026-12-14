@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body onload="checkCookie()">
 <header>
   <nav class="navbar">
       <a href="index.html" class="brand">Asia on a Budget</a>
@@ -95,6 +95,19 @@
   
 </main>
 
+<div id="cookies" class="cookies">
+  <div>
+    <button type="button" class="close" onclick="declineCookies()" aria-label="Close">&times;</button>
+    <h3>Cookies &amp; Privacy</h3>
+    <p>This website uses cookies to enhance your browsing experience on Asia on a Budget.</p>
+    
+    <div class="cookies-actions">
+      <button type="button" onclick="acceptCookies()">Accept</button>
+      <button type="button" onclick="declineCookies()">Decline</button>
+    </div>
+  </div>
+</div>
+
 <footer>
   <p>Asia on a Budget - Airah Reyes</p>
   <p>Honest travel guides &amp; Budget tips for first-timers</p>
@@ -103,6 +116,7 @@
   </a>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="js/calculator.js"></script>
+<script src="js/cookies.js"></script>
 </body>
 </html>
