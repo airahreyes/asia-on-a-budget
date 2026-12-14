@@ -483,7 +483,7 @@ footer img {
   background-color: white;
   color: var(--blue);
   text-decoration: none;
-  font: 0.95rem;
+  font-size: 0.95rem;
   font-weight: bold;
 }
 

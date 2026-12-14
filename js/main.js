@@ -5,7 +5,7 @@ function calculateBudget() {
     const result = document.getElementById('budget-result');
 
     if (days===''||days <1) {
-        result.textContent = 'Please enter at least 1 day'
+        result.textContent = 'Please enter at least 1 day';
         return;
     }
 
