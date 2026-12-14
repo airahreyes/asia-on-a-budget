@@ -16,15 +16,15 @@ The website is organized into clear pages.
 - my-experience.html: About me and my personal travel log with photo carousels
   
 ## Technologies
-HTML, CSS, JavaScript to create a functioning calcultor used for budgeting and the cookies form, Bootstrap for the carousels, Reveal.js for project presentation and GitHub Pages.
+HTML, CSS, JavaScript to create a functioning calculator used for budgeting and the cookies form, Bootstrap for the carousels, Reveal.js for project presentation and GitHub Pages.
 
 ## How to view it
 - Online: Open [https://airahreyes.github.io/asia-on-a-budget](https://airahreyes.github.io/asia-on-a-budget)
 - Locally: Clone the repository and open index.html in your browser: git clone [https://github.com/airahreyes/asia-on-a-budget.git](https://github.com/airahreyes/asia-on-a-budget.git)
 ## Credits
-- Pictures: every pics used was taken by me
+- Pictures: all pictures used were taken by me
 - Github icon: [link](https://icons.getbootstrap.com/icons/github/)
-- Websites used for inspiration purpouse: [link](https://silvias-trips.com/)
+- Websites used for inspiration purpose: [link](https://silvias-trips.com/)
 
 ## AI use
 Generative AI tools were used strictly as a debugging assistant for CSS layout troubleshooting, responsive fixes, and code review. All travel guides, personal experiences, photographs, and design decisions are original.
